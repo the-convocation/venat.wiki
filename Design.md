@@ -57,6 +57,9 @@ Provide go-live and other notifications for twitch streamers.
 #### YouTube
 Provide go-live and other notifications for youtube streamers.
 
+#### Picarto
+Provide go-live and other notifications for picarto streamers.
+
 ### Social Media Support
 
 #### Reddit
