@@ -78,3 +78,7 @@ Website for end-users on how to use and faq.
 
 # Admin Dashboard
 Provide config options for server admins to opt-in to what modules they want to apply.
+
+## Tech Stack
+* TypeScript
+* React
