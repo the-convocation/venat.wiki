@@ -8,6 +8,7 @@
 * Jest
 * DiscordJS
 * discord-nestjs
+* Postgres
 
 ## Venat
 Primary application that pulls together the following modules to support the discord bot.
