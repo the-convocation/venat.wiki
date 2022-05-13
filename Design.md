@@ -54,9 +54,6 @@ Provide integration with fashion report data to share weekly items.
 #### Twitch
 Provide go-live and other notifications for twitch streamers.
 
-#### Mixer
-Provide go-live and other notifications for mixer streamers.
-
 #### YouTube
 Provide go-live and other notifications for youtube streamers.
 
