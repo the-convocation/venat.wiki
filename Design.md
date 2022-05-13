@@ -23,6 +23,11 @@ Provide auto kick/ban based on conditions and more.
 #### Role Reactions
 Allow users to opt-in to server roles through emote reactions.
 
+### FFXIV Features
+
+#### Timers
+Daily/Weekly/etc. timers.
+
 ### Community Site Integrations
 
 #### Lodestone
