@@ -1,1 +1,0 @@
-Use links on right side.
