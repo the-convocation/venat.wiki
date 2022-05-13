@@ -31,17 +31,11 @@ Provide integration with lodestone such as character look-ups.
 #### Universalis
 Provide integration with Universalis such as price history.
 
-#### TeamCraft
-Provide integration with TeamCraft such as crafting recipes.
-
 #### Etro
 Provide integration with Etro to show gear sets.
 
 #### FFLogs
 Provide integration with FFLogs to show parse summaries.
-
-#### XIV Analysis
-Provide integration with XIV Analysis to show summarized results.
 
 #### Eorzea Collection
 Provide integration with Eorzea Collection to show glamour sets.
