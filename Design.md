@@ -57,6 +57,14 @@ Provide go-live and other notifications for twitch streamers.
 #### YouTube
 Provide go-live and other notifications for youtube streamers.
 
+### Social Media Support
+
+#### Reddit
+Show reddit feeds.
+
+#### Twitter
+Show twitter feeds.
+
 ### Fun & Games
 
 #### Server Reputation
