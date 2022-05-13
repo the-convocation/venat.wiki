@@ -3,6 +3,7 @@
 ## Tech Stack
 * TypeScript
 * NestJS
+* Yarn
 * TypeORM
 * Jest
 * DiscordJS
