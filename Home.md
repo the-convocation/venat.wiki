@@ -1,1 +1,1 @@
-Welcome to the venat wiki!
+Use links on right side.
